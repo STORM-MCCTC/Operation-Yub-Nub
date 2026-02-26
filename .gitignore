@@ -1,0 +1,13 @@
+cafeteria/db.sqlite3
+cafeteria/cafeteria_app/migrations/__pycache__/__init__.cpython-314.pyc
+cafeteria/cafeteria/__pycache__/wsgi.cpython-314.pyc
+cafeteria/cafeteria/__pycache__/urls.cpython-314.pyc
+cafeteria/cafeteria/__pycache__/settings.cpython-314.pyc
+cafeteria/cafeteria/__pycache__/__init__.cpython-314.pyc
+cafeteria/cafeteria_app/__pycache__/views.cpython-314.pyc
+cafeteria/cafeteria_app/__pycache__/models.cpython-314.pyc
+cafeteria/cafeteria_app/__pycache__/admin.cpython-314.pyc
+cafeteria/cafeteria_app/__pycache__/apps.cpython-314.pyc
+cafeteria/cafeteria_app/__pycache__/__init__.cpython-314.pyc
+cafeteria/cafeteria_app/__pycache__/urls.cpython-314.pyc
+venv
